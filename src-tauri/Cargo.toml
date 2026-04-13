@@ -1,0 +1,21 @@
+[package]
+name = "dns-filter-app"
+version = "1.0.0"
+description = "A simple Windows app that protects your privacy by blocking trackers at the DNS level"
+authors = ["DNS Filter App"]
+edition = "2021"
+
+[lib]
+name = "dns_filter_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+tauri-plugin-shell = "2"
+tauri-plugin-process = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

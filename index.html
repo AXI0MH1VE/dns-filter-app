@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DNS Filter App</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <main class="container">
+      <div class="header">
+        <h1>DNS Filter App</h1>
+        <p class="subtitle">Protect your privacy with one click</p>
+      </div>
+
+      <div class="status-section">
+        <div id="status-icon" class="status-icon protected">
+          <svg id="shield-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h2 id="status-text" class="status-text">Protected</h2>
+        <p id="status-detail" class="status-detail">AdGuard DNS is active</p>
+      </div>
+
+      <div class="controls">
+        <div class="level-selector">
+          <label for="protection-level">Protection Level</label>
+          <select id="protection-level">
+            <option value="basic">Basic (Recommended)</option>
+            <option value="strict">Strict (More blocking)</option>
+          </select>
+        </div>
+
+        <button id="toggle-btn" class="toggle-btn enabled">
+          <span id="btn-text">Disable Protection</span>
+        </button>
+      </div>
+
+      <div class="info-section">
+        <h3>What does this do?</h3>
+        <p>When enabled, this app changes your DNS settings to block trackers and ads at the source. Your browsing becomes more private without slowing you down.</p>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <span>Please wait...</span>
+      </div>
+    </main>
+  </body>
+</html>
